@@ -11,7 +11,7 @@ SDKs.
 ## Install
 
 ```swift
-.package(url: "https://github.com/smileidentity/custos-spm", exact: "0.0.1-SNAPSHOT.12")
+.package(url: "https://github.com/smileidentity/custos-spm", exact: "0.0.1-SNAPSHOT.13")
 ```
 
 Pin it exactly. An app that uses a Smile ID SDK takes the version that SDK pins, or leaves
