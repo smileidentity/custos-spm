@@ -17,18 +17,18 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "CustosFFI",
-      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.11/CustosFFI.xcframework.zip",
-      checksum: "8aeba75524082aae2cd0960d1d810a6fe224dd2cb577b07d2bd7dad361012f27"
+      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.12/CustosFFI.xcframework.zip",
+      checksum: "06cea5193b3b0a9b1b8e83286f3907087eaa583682b938810ceb597eb6fcab0d"
     ),
     .binaryTarget(
       name: "Custos",
-      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.11/Custos.xcframework.zip",
-      checksum: "d0cbee821276b82cb015241320b966d2acb48382f225021f3f520d11d5bd8197"
+      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.12/Custos.xcframework.zip",
+      checksum: "68ecf4dfca030f06318ef19a4e7c63df077a3d7972e87bb19e4b196282427fbd"
     ),
     .binaryTarget(
       name: "CustosTesting",
-      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.11/CustosTesting.xcframework.zip",
-      checksum: "770b61cc9a0e57e885b24134223a06d35fc17b547ae52ef140fdcdf33c90952d"
+      url: "https://github.com/smileidentity/custos-spm/releases/download/v0.0.1-SNAPSHOT.12/CustosTesting.xcframework.zip",
+      checksum: "559e1764f64907947feed959786e9550de255390f470bad71972aa0e976cb12c"
     ),
   ]
 )
